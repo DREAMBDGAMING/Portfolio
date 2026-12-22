@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lynx | Video editor from Bangladesh</title>
+  <meta name="description"
+    content="Video editor from Bangladesh: gaming montages, motion graphics, Minecraft thumbnails, Discord setup.">
+  <script>document.documentElement.className = 'js'</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Syne:wght@600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme-2.css">
+</head>
+
+<body>
+  <div id="bar"></div>
+  <div id="dot"></div>
+
+  <header>
+    <a href="#top" class="logo">LynxCoreStudio</a>
+    <nav id="nav">
+      <a href="#work">Work</a><a href="#thumbs">Thumbnails</a><a href="#about">About</a><a
+        href="#services">Services</a><a href="#contact">Contact</a>
+    </nav>
+    <button id="menu" aria-expanded="false">Menu</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-img" id="avatar" src="avator.png" alt="Lynx mascot">
+      <h1 class="big" aria-label="Lynx">Lynx</h1>
+      <div class="hero-row">
+        <p data-r>Video editor from Bangladesh. I make <b>gaming montages, motion graphics</b> and Minecraft thumbnails.
+        </p>
+        <div class="btns" data-r style="--d:.2s">
+          <a class="btn solid mag" href="#work">See my work</a>
+          <a class="btn mag" href="#contact">Hire me</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="marq" aria-hidden="true">
+      <div id="marq"></div>
+    </div>
+
+    <section id="work">
+      <h2 class="mask"><span>Selected work</span></h2>
+      <p class="sub" data-r>Tap a video to play it. The first one is my showreel.</p>
+      <div class="vids" id="vids"></div>
+    </section>
+
+    <section id="thumbs" style="padding-top:0">
+      <h2 class="mask"><span>Thumbnails</span></h2>
+      <p class="sub" data-r>Minecraft thumbnails made to get clicked.</p>
+      <div class="thumbs">
+        <div class="thumb" data-r><img loading="lazy" src="thumb1.png" alt="Thumbnail 1"></div>
+        <div class="thumb" data-r style="--d:.1s"><img loading="lazy" src="thumb2.png" alt="Thumbnail 2"></div>
+        <div class="thumb" data-r style="--d:.2s"><img loading="lazy" src="thumb3.png" alt="Thumbnail 3"></div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div>
+        <h2 class="mask"><span>About me</span></h2>
+        <p style="margin-top:34px" data-r>I'm a Muslim video editor based in <b>Bangladesh</b>. I care about clean
+          pacing, strong sound and visuals that hold attention.</p>
+        <p data-r>I work in <b>After Effects</b> for motion graphics, <b>Premiere Pro</b> for cutting, and
+          <b>Photoshop</b> with <b>Blender</b> for 3D thumbnails.
+        </p>
+        <div class="stats" data-r>
+          <div><strong data-count="12" data-suffix="+">0</strong><span>Clients</span></div>
+          <div><strong data-count="4">0</strong><span>Pro tools</span></div>
+          <div><strong data-count="100" data-suffix="%">0</strong><span>Halal work</span></div>
+        </div>
+        <div class="tools" data-r>
+          <img src="adobe-after-effects-icon.png" alt="After Effects"><img src="adobe-premiere-pro-icon.png"
+            alt="Premiere Pro"><img src="adobe-photoshop-icon.png" alt="Photoshop"><img src="blender-icon.png"
+            alt="Blender">
+        </div>
+      </div>
+      <img src="avator.png" alt="" data-r style="filter:grayscale(1);max-width:380px;justify-self:center">
+    </section>
+
+    <section id="services" class="light">
+      <h2 class="mask"><span>Services</span></h2>
+      <p class="sub" data-r>What I can do for you.</p>
+      <div>
+        <div class="row" data-r>
+          <h3>Video editing</h3>
+          <p>Gaming montages, reels and YouTube edits with smooth pacing, sound design and motion graphics.</p>
+        </div>
+        <div class="row" data-r>
+          <h3>Thumbnails</h3>
+          <p>High-click Minecraft and gaming thumbnails, with 3D renders when the video needs them.</p>
+        </div>
+        <div class="row" data-r>
+          <h3>Discord setup</h3>
+          <p>Full server setup: channels, roles, permissions, bots and a clean look.</p>
+        </div>
+        <div class="row" data-r>
+          <h3>Minecraft assets</h3>
+          <p>Custom texture packs (PvP or realistic) and detailed skins made for your style.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div data-r><b>1. Brief</b>
+          <p>You tell me what you need and when.</p>
+        </div>
+        <div data-r style="--d:.1s"><b>2. Draft</b>
+          <p>I send a first version fast.</p>
+        </div>
+        <div data-r style="--d:.2s"><b>3. Revise</b>
+          <p>We fix anything you want changed.</p>
+        </div>
+        <div data-r style="--d:.3s"><b>4. Deliver</b>
+          <p>You get the final files, ready to post.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <h2 class="mask"><span>Kind words</span></h2>
+      <div class="quotes" style="margin-top:60px">
+        <!-- Only keep real reviews -->
+        <figure data-r>
+          <blockquote>The motion graphics were insane. Completely transformed my intro.</blockquote>
+          <figcaption>ShadowPvP</figcaption>
+        </figure>
+        <figure data-r style="--d:.1s">
+          <blockquote>Best Discord dev I've worked with. Clean permissions and a flawless bot setup.</blockquote>
+          <figcaption>LightLyx</figcaption>
+        </figure>
+        <figure data-r style="--d:.2s">
+          <blockquote>Great communication and fast delivery on the Minecraft texture pack.</blockquote>
+          <figcaption>UltraBuilds</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="mask"><span>Let's work.</span></h2>
+      <div class="btns" data-r>
+        <a class="btn solid mag" id="mail" href="#">Send an email</a>
+        <a class="btn mag" id="disc" href="#">Message on Discord</a>
+      </div>
+      <footer><span>&copy; 2026 Lynx</span><span>Made in Bangladesh</span></footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

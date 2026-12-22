@@ -1,0 +1,17 @@
+/* Design 2: Paper. Light, editorial serif, calm and elegant. */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+:root{--bg:#f0f0f0;--ink:#0d0d0d;--mute:#666;--line:#cfcfcf;--card:#fff}
+h1,h2,h3,.logo,.stats strong,.marq div,.steps b{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.02em}
+.logo{font-size:1.7rem}
+.big{font-style:italic;font-size:clamp(6rem,28vw,28rem)}
+h2{font-size:clamp(3rem,9vw,8rem)}
+body::after{opacity:.05}
+.btn,.shot,.thumb,.quotes figure{border-radius:0}
+.hero-img{mix-blend-mode:multiply}
+.light{background:#0d0d0d;color:#f0f0f0}
+.light .sub,.light .row p,.steps p{color:#999}
+.row,.row:last-of-type{border-color:#333}
+.row::before{background:#f0f0f0}
+.row:hover{color:#0d0d0d}.row:hover p{color:#555}
+.steps div{border-top-color:#f0f0f0}
+@media(max-width:800px){nav{font:400 2.8rem 'Instrument Serif',serif}}

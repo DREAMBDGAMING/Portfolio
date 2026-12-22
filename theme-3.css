@@ -1,0 +1,22 @@
+/* Design 3: Grid. Black and white, mono type, hard edges, outline letters. */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+:root{--bg:#000;--ink:#fff;--mute:#9a9a9a;--line:#fff;--card:#000}
+body{font:400 .98rem/1.7 'Space Mono',monospace}
+h1,h2,h3,.logo,.stats strong,.marq div,.steps b{font-family:'Space Mono',monospace;font-weight:700;letter-spacing:-.05em}
+body::after{display:none}
+#dot{border-radius:0}
+section{border-top:1px solid #fff}
+.big{font-size:clamp(4.5rem,20vw,22rem);letter-spacing:-.08em}
+.big span{color:transparent;-webkit-text-stroke:2px var(--ink);transition:color .4s}
+.big:hover span{color:var(--ink)}
+h2{font-size:clamp(2.2rem,6vw,5rem)}
+.btn{border-radius:0;border-width:2px;box-shadow:6px 6px 0 #fff;transition:background .3s,color .3s,box-shadow .3s}
+.btn:hover{box-shadow:0 0 0 #fff}
+.shot,.thumb,.quotes figure{border-radius:0;border:1px solid #fff}
+.thumb:hover,.quotes figure:hover{box-shadow:8px 8px 0 #fff}
+.play{border-radius:0}
+.hero-img{filter:grayscale(1) contrast(1.5);mix-blend-mode:screen}
+.light{background:#fff;color:#000}
+.row,.row:last-of-type{border-color:#000}
+.steps div{border-top-color:#000}
+@media(max-width:800px){nav{font:700 2.2rem 'Space Mono',monospace}}
